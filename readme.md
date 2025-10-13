@@ -59,7 +59,7 @@ CREATE TABLE IF NOT EXISTS livres (
 Utilisez la commande `mariadb_config` pour obtenir automatiquement les drapeaux `-I` (inclusion) et `-L` (librairie) nécessaires. C'est la méthode la plus robuste sur Linux :
 
 ```bash
-g++ db_crud.cpp -o db_app $(mariadb_config --cflags --libs)
+g++ test.cpp -o test -lmariadb
 ```
 
 ### 2\. Exécution
@@ -67,7 +67,7 @@ g++ db_crud.cpp -o db_app $(mariadb_config --cflags --libs)
 Lancez l'application compilée :
 
 ```bash
-./db_app
+./test_app
 ```
 
 ### Comportement du Programme
