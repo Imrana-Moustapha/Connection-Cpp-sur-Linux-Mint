@@ -19,6 +19,10 @@ int main() {
     const char *db = "biblio"; // À remplacer par votre nom de base de données
     unsigned int port = 3306;
 
+
+
+
+
     // 2. Établir la connexion
     // On utilise 0 pour le socket et 0 pour les flags clients par défaut
     if (mysql_real_connect(conn, host, user, passwd, db, port, 0, 0) == NULL) {
