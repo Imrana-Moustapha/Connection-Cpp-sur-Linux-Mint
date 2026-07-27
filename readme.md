@@ -1,6 +1,6 @@
-# 🚀 Projet : Connectivité C++ avec MariaDB/MySQL
+# Projet : Connectivité C++ avec MariaDB/MySQL
 
-## 📝 Description du Projet
+## Description du Projet
 
 Ce dépôt contient un exemple de code C++ (`test.cpp`) qui sert de démonstration complète pour la gestion des bases de données relationnelles sur un système **Linux Mint** (ou tout autre système basé sur Debian/Ubuntu).
 
@@ -52,7 +52,7 @@ CREATE TABLE IF NOT EXISTS livres (
 
 -----
 
-## 🚀 Compilation et Exécution
+## Compilation et Exécution
 
 ### 1\. Compilation
 
